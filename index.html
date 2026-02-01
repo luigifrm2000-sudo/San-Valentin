@@ -6,14 +6,28 @@
 
   <style>
     body {
-      font-family: Arial, sans-serif;
-      height: 100vh;
-      overflow: hidden;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
-    }
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(
+    120deg,
+    #ff758c,
+    #ff7eb3,
+    #fad0c4,
+    #ffe0e9
+  );
+  background-size: 300% 300%;
+  animation: fondoRomantico 10s ease infinite;
+}
+
+@keyframes fondoRomantico {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
 
     .card {
       background: white;
